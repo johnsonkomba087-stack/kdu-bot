@@ -1,0 +1,19 @@
+University Grading Policy information:
+
+Marks between 95 and 100 → Grade A+, Grade Point 4.50, Level: Outstanding
+
+Marks between 90 and less than 95 → Grade A, Grade Point 4.00, Level: Excellent
+
+Marks between 85 and less than 90 → Grade B+, Grade Point 3.50, Level: Very Good
+
+Marks between 80 and less than 85 → Grade B, Grade Point 3.00, Level: Good
+
+Marks between 75 and less than 80 → Grade C+, Grade Point 2.50, Level: Average
+
+Marks between 70 and less than 75 → Grade C, Grade Point 2.00, Level: Satisfactory
+
+Marks between 65 and less than 70 → Grade D+, Grade Point 1.50, Level: Fair
+
+Marks between 60 and less than 65 → Grade D, Grade Point 1.00, Level: Poor
+
+Marks less than 60 → Grade F, Grade Point 0, Level: Fail
